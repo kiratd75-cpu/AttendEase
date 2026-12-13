@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AttendEase | Attendance Manager</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="brand">
+      <div class="brand-icon">A</div>
+      <div>
+        <h2>AttendEase</h2>
+        <p>Smart Attendance Manager</p>
+      </div>
+    </div>
+    <div class="creator">Created by Kiratjit ✨</div>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">YOUR ACADEMIC COMPANION</p>
+        <h1>Manage your attendance <span>beautifully.</span></h1>
+        <p class="subtitle">
+          Keep track of your classes and stay on top of your attendance goals.
+        </p>
+      </div>
+      <div class="welcome-icon">📚</div>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-top">
+          <span>Total Subjects</span>
+          <span class="stat-icon purple">📖</span>
+        </div>
+        <h2 id="totalSubjects">0</h2>
+        <p>Subjects added</p>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-top">
+          <span>Overall Attendance</span>
+          <span class="stat-icon pink">📊</span>
+        </div>
+        <h2 id="overallAttendance">0%</h2>
+        <p>Across all subjects</p>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-top">
+          <span>Classes Attended</span>
+          <span class="stat-icon green">✓</span>
+        </div>
+        <h2 id="totalAttended">0</h2>
+        <p>Classes completed</p>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-top">
+          <span>Target Attendance</span>
+          <span class="stat-icon orange">🎯</span>
+        </div>
+        <h2 id="targetDisplay">85%</h2>
+        <p>Your attendance goal</p>
+      </div>
+    </section>
+
+    <section class="content-grid">
+
+      <div class="panel add-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">GET STARTED</p>
+            <h2>Add a subject</h2>
+          </div>
+          <span class="heading-icon">＋</span>
+        </div>
+
+        <form id="attendanceForm">
+          <div class="form-group">
+            <label for="subjectName">Subject name</label>
+            <input
+              type="text"
+              id="subjectName"
+              placeholder="e.g. Mathematics"
+              maxlength="45"
+              required
+            >
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="totalClasses">Classes conducted</label>
+              <input
+                type="number"
+                id="totalClasses"
+                placeholder="e.g. 40"
+                min="0"
+                step="1"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="attendedClasses">Classes attended</label>
+              <input
+                type="number"
+                id="attendedClasses"
+                placeholder="e.g. 35"
+                min="0"
+                step="1"
+                required
+              >
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="targetInput">Attendance target (%)</label>
+            <input
+              type="number"
+              id="targetInput"
+              value="85"
+              min="1"
+              max="100"
+              step="1"
+              required
+            >
+          </div>
+
+          <button type="submit" class="primary-btn" id="submitBtn">
+            <span>＋</span> Add Subject
+          </button>
+          <button type="button" class="cancel-btn" id="cancelEdit" hidden>
+            Cancel Editing
+          </button>
+        </form>
+        <p class="form-note">Your data is saved automatically in this browser.</p>
+      </div>
+
+      <div class="panel subjects-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">YOUR PROGRESS</p>
+            <h2>My Subjects</h2>
+          </div>
+          <span class="subject-count" id="subjectCount">0 subjects</span>
+        </div>
+
+        <div id="subjectsList" class="subjects-list">
+          <div class="empty-state">
+            <div>📚</div>
+            <h3>No subjects yet!</h3>
+            <p>Add your first subject to see your attendance here.</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="tip-card">
+      <div class="tip-icon">💡</div>
+      <div>
+        <h3>Attendance tip</h3>
+        <p>
+          Consistency is the key! Keep attending your classes and
+          check your attendance regularly to stay above your target.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <p>Made with 💗 by <strong>Kiratjit</strong></p>
+      <p>AttendEase © 2026 | All rights reserved.</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
